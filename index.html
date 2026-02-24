@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | Lüks Restoran</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">AURA</div>
+        <ul class="nav-links">
+            <li><a href="#home">Ana Sayfa</a></li>
+            <li><a href="#menu">Menü</a></li>
+            <li><a href="#about">Hakkımızda</a></li>
+            <li><a href="#contact">İletişim</a></li>
+        </ul>
+        <button class="btn-primary">Rezervasyon</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="subtitle">Mükemmelliği Deneyimleyin</span>
+            <h1 id="hero-title">Mutfak Sanatı</h1>
+            <p id="hero-desc">Saf bir zarafet atmosferinde, dünya standartlarında şefler tarafından hazırlanan lezzet
+                senfonisini keşfedin.</p>
+            <a href="#menu" class="btn-outline">Menüyü İncele</a>
+        </div>
+    </header>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Menü</h2>
+            <div id="menu-container">
+                <!-- Menu categories will be dynamically injected here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>AURA</h3>
+                <p id="footer-desc">Modern mutfağı yeniden tanımlıyoruz.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Çalışma Saatleri</h4>
+                <p id="op-hours">Çar - Paz: 17:00 - 23:00</p>
+                <p>Pzt - Sal: Kapalı</p>
+            </div>
+            <div class="footer-col">
+                <h4>Konum</h4>
+                <p id="location">123 Lezzet Sokağı, Nişantaşı, İstanbul</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aura Lüks Restoran. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
